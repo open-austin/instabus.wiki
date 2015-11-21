@@ -70,3 +70,32 @@ Get the predicted (based on real-time data not scheduled data) at `data.entry.ar
 
 #### Example
 **[arrivals-and-departures-for-stop.json](https://gist.github.com/scascketta/88d21782a9fabe3d1e48)**
+
+## All Routes
+```
+/api/where/routes-for-agency/<agency-id>.json?key=TEST
+```
+
+#### Example
+**[routes-for-agency.json](https://gist.github.com/scascketta/3df0e4795c1e9c49adc2)**
+
+## Trip Shape
+
+Shapes are described using polylines, which are encoding using Google's [Encoded Polyline Algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Might be able to use [Leaflet.encoded](https://github.com/jieter/Leaflet.encoded) to decode polylines. One of the `Leaflet.encoded` examples:
+
+```javascript
+var encoded = "_p~iF~cn~U_ulLn{vA_mqNvxq`@";
+var polyline = L.Polyline.fromEncoded(encoded);
+
+// prints an array of 3 LatLng objects.
+console.log(polyline.getLatLngs());
+```
+
+Link:
+
+```
+/api/where/shape/<shape-id>.json?key=TEST
+```
+
+#### Example
+**[shape.json](https://gist.github.com/scascketta/835ec641c76bbe60b4bb)**
