@@ -1,5 +1,3 @@
-# Using the OneBusAway API
-
 [API Docs](http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html)
 
 All calls to OBA require a `key`, you can just use `TEST` to start with.
@@ -11,10 +9,8 @@ All calls to OBA require a `key`, you can just use `TEST` to start with.
   /api/where/trips-for-location.json?key=TEST&lat=47.653&lon=-122.307&latSpan=0.008&lonSpan=0.008
   ```
 
-Example:
-```
-http://api.tampa.onebusaway.org/api/where/trips-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08
-```
+#### Example
+<a href="http://api.tampa.onebusaway.org/api/where/trips-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08" target="_blank">http://api.tampa.onebusaway.org/api/where/trips-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08</a>
 
 Params
 
@@ -29,10 +25,8 @@ The response has a list of the nearby trips accessible as `data.list`. The ID fo
 /api/where/trip-details/<trip_id>.json?key=TEST
 ```
 
-Example: 
-```
-http://api.tampa.onebusaway.org/api/where/trip-details/Hillsborough%20Area%20Regional%20Transit_102717.json?key=TEST
-```
+#### Example
+<a href="http://api.tampa.onebusaway.org/api/where/trip-details/Hillsborough%20Area%20Regional%20Transit_102717.json?key=TEST" target="_blank">http://api.tampa.onebusaway.org/api/where/trip-details/Hillsborough%20Area%20Regional%20Transit_102717.json?key=TEST</a>
 
 Get a list of arrival times from the response:
 ```javascript
@@ -50,10 +44,8 @@ You can also call:
 /api/where/agency/<agency-id>.json?key=TEST
 ```
 
-Example:
-```
-http://api.tampa.onebusaway.org/api/where/agency/Hillsborough%20Area%20Regional%20Transit.json?key=TEST
-```
+#### Example
+<a href="http://api.tampa.onebusaway.org/api/where/agency/Hillsborough%20Area%20Regional%20Transit.json?key=TEST" target="_blank">http://api.tampa.onebusaway.org/api/where/agency/Hillsborough%20Area%20Regional%20Transit.json?key=TEST</a>
 
 # Nearby Routes
 
@@ -62,10 +54,9 @@ Get nearby routes:
 /api/where/routes-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08
 ```
 
-Example:
-```
-http://api.tampa.onebusaway.org/api/where/routes-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08
-```
+
+#### Example
+<a href="http://api.tampa.onebusaway.org/api/where/routes-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08" target="_blank">http://api.tampa.onebusaway.org/api/where/routes-for-location.json?key=TEST&lat=27.9681&lon=-82.4764&latSpan=0.08&lonSpan=0.08</a>
 
 Get the route data from a response at `data.list`.
 
@@ -77,7 +68,5 @@ Get the route data from a response at `data.list`.
 
 Get the predicted (based on real-time data not scheduled data) at `data.entry.arrivalsAndDepartures[i].predictedArrivalTime`.
 
-Example:
-```
-http://api.tampa.onebusaway.org/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_6891.json?key=TEST
-```
+#### Example
+<a href="http://api.tampa.onebusaway.org/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_6891.json?key=TEST" target="_blank">http://api.tampa.onebusaway.org/api/where/arrivals-and-departures-for-stop/Hillsborough%20Area%20Regional%20Transit_6891.json?key=TEST</a>
