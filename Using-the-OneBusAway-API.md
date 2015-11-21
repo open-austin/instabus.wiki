@@ -26,7 +26,7 @@ The response has a list of the nearby trips accessible as `data.list`. The ID fo
 ```
 
 #### Example
-[trip-details.json](https://gist.github.com/scascketta/16b5d2d8a426fe6c2220)
+**[trip-details.json](https://gist.github.com/scascketta/16b5d2d8a426fe6c2220)**
 
 Get a list of arrival times from the response:
 ```javascript
@@ -45,7 +45,7 @@ You can also call:
 ```
 
 #### Example
-[agency.json](https://gist.github.com/scascketta/01dcc5aa935cef3a9975)
+**[agency.json](https://gist.github.com/scascketta/01dcc5aa935cef3a9975)**
 
 # Nearby Routes
 
@@ -56,7 +56,7 @@ Get nearby routes:
 
 
 #### Example
-[routes-for-location.json](https://gist.github.com/scascketta/fdfa8fbc32439062ec7e)
+**[routes-for-location.json](https://gist.github.com/scascketta/fdfa8fbc32439062ec7e)**
 
 Get the route data from a response at `data.list`.
 
@@ -69,4 +69,4 @@ Get the route data from a response at `data.list`.
 Get the predicted (based on real-time data not scheduled data) at `data.entry.arrivalsAndDepartures[i].predictedArrivalTime`.
 
 #### Example
-[arrivals-and-departures-for-stop.json](https://gist.github.com/scascketta/88d21782a9fabe3d1e48)
+**[arrivals-and-departures-for-stop.json](https://gist.github.com/scascketta/88d21782a9fabe3d1e48)**
