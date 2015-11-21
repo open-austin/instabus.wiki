@@ -8,7 +8,6 @@ Contents:
 * [Agency Info](#agency)
 * [Nearby Routes](#nearby-routes)
 * [Arrival Times for a Stop](#arrival-times-for-stop)
-* [Arrival Times for a Stop](#arrival-times-for-stop)
 * [All Routes](#all-routes)
 * [Trip Shape](#trip-shape)
 * [Trips for a Route](#trips-for-a-route)
