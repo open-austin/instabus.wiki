@@ -81,6 +81,8 @@ Get the predicted (based on real-time data not scheduled data) at `data.entry.ar
 
 ## Trip Shape
 
+Shapes belong to trips, so you need to get the details for a trip to find its shapes.
+
 Shapes are described using polylines, which are encoded using Google's [Encoded Polyline Algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Might be able to use [Leaflet.encoded](https://github.com/jieter/Leaflet.encoded) to decode polylines. One of the `Leaflet.encoded` examples:
 
 ```javascript
@@ -99,3 +101,15 @@ Link:
 
 #### Example
 **[shape.json](https://gist.github.com/scascketta/835ec641c76bbe60b4bb)**
+
+## (Active) Trips for a Route
+
+In order to render routes on a map, we need to get shape (polyline) data from OBA. To get a polyline for a shape, we need the shape's ID. Shapes belong to trips, so we need to get all the trips for a route.
+
+#### Example
+**[trips-for-route.json](https://gist.github.com/scascketta/82a7db1f7b7edf153b94)**
+
+Link:
+```
+/api/where/trips-for-route/<route-id>.json?key=TEST
+```
