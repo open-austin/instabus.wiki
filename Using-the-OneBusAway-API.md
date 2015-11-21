@@ -81,7 +81,7 @@ Get the predicted (based on real-time data not scheduled data) at `data.entry.ar
 
 ## Trip Shape
 
-Shapes are described using polylines, which are encoding using Google's [Encoded Polyline Algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Might be able to use [Leaflet.encoded](https://github.com/jieter/Leaflet.encoded) to decode polylines. One of the `Leaflet.encoded` examples:
+Shapes are described using polylines, which are encoded using Google's [Encoded Polyline Algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Might be able to use [Leaflet.encoded](https://github.com/jieter/Leaflet.encoded) to decode polylines. One of the `Leaflet.encoded` examples:
 
 ```javascript
 var encoded = "_p~iF~cn~U_ulLn{vA_mqNvxq`@";
