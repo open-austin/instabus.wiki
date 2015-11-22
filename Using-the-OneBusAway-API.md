@@ -91,7 +91,7 @@ Get the predicted (based on real-time data not scheduled data) at `data.entry.ar
 
 ## Trip Shape
 
-Shapes belong to trips, so you need to get the details for a trip to find its shapes.
+Shapes belong to trips, so you need to get the details for a trip to find its shapes. The responses from `trips-for-route` or `trips-for-location` will include the shape ID for a trip in the `references.trips` section.
 
 Shapes are described using polylines, which are encoded using Google's [Encoded Polyline Algorithm](https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Might be able to use [Leaflet.encoded](https://github.com/jieter/Leaflet.encoded) to decode polylines. One of the `Leaflet.encoded` examples:
 
