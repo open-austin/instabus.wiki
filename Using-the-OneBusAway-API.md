@@ -16,10 +16,9 @@ Contents:
 ## Nearby Trips
 
 ### Get the trips that are nearby a location:
-  ```
-  /api/where/trips-for-location.json?key=TEST&lat=47.653&lon=-122.307&latSpan=0.008&lonSpan=0.008&includeSchedule=true
-  ```
-
+```
+/api/where/trips-for-location.json?key=TEST&lat=47.653&lon=-122.307&latSpan=0.008&lonSpan=0.008&includeSchedule=true
+```
 
 **[trips-for-location.json](https://gist.github.com/scascketta/0ee07dcdc9415b2db521)**
 
@@ -29,7 +28,7 @@ Params:
 * `latSpan`, `lonSpan` (bounding box around your location provided above)
 * `includeSchedule` (should always be true)
 
-The response has a list of the nearby trips accessible as `data.list`. The ID for these trips are named `tripId`.
+The response has a list of the nearby trips accessible as `data.list`. The ID for these trips are named `tripId`. To include the schedule for a trip, pass the `includeSchedule=true` query param. Sometimes the schedule is not included.
 
 
 ### Get the arrival times for a trip:
@@ -117,14 +116,14 @@ Link:
 
 ## Trips for a Route
 
-In order to render routes on a map, we need to get shape (polyline) data from OBA. To get a polyline for a shape, we need the shape's ID. Shapes belong to trips, so we need to get all the trips for a route.
+In order to render routes on a map, we need to get shape (polyline) data from OBA. To get a polyline for a shape, we need the shape's ID. Shapes belong to trips, so we need to get all the trips for a route. You can ask for the trip details (with stop times) with the query param `includeSchedules=true`, but sometimes it doesn't include it (even if the route has active trips).
 
 #### Example
 **[trips-for-route.json](https://gist.github.com/scascketta/82a7db1f7b7edf153b94)**
 
 Link:
 ```
-/api/where/trips-for-route/<route-id>.json?key=TEST
+/api/where/trips-for-route/<route-id>.json?key=TEST&includeSchedules=true&includeStatus=true
 ```
 
 ## Stops for a Route
