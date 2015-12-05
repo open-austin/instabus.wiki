@@ -118,6 +118,8 @@ Link:
 
 In order to render routes on a map, we need to get shape (polyline) data from OBA. To get a polyline for a shape, we need the shape's ID. Shapes belong to trips, so we need to get all the trips for a route. You can ask for the trip details (with stop times) with the query param `includeSchedules=true`, but sometimes it doesn't include it (even if the route has active trips).
 
+:warning: `trips-for-route` will return trips that aren't on the requested route. These trips are linked by block ID. https://github.com/OneBusAway/onebusaway-application-modules/issues/90
+
 #### Example
 **[trips-for-route.json](https://gist.github.com/scascketta/82a7db1f7b7edf153b94)**
 
