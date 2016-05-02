@@ -2,7 +2,7 @@
 
 - http://52.88.82.199:8080/onebusaway-api-webapp/api/where/agencies-with-coverage.json?key=TEST
 
-#### do the vehicles have locations?
+#### Do the vehicles have locations?
 
 - http://52.88.82.199:8080/onebusaway-api-webapp/api/where/vehicles-for-agency/1.json?key=TEST
 
