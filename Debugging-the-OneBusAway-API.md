@@ -22,7 +22,7 @@ http://52.88.82.199:6996/json?url=https://data.texas.gov/download/eiei-9rpf/appl
 - look at header.timestamp
 - look at trip.start_time
 
-#### Was a new gtfs file released?
+#### Was a new GTFS file released?
 
 - https://data.texas.gov/capital-metro
 
