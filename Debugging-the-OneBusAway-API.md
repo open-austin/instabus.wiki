@@ -6,7 +6,7 @@
 
 - http://52.88.82.199:8080/onebusaway-api-webapp/api/where/vehicles-for-agency/1.json?key=TEST
 
-#### Is oba consuming the pb feeds correctly?
+#### Is OBA consuming the protobuf feeds correctly?
 
 - http://52.88.82.199:8080/onebusaway-api-webapp/api/gtfs_realtime/vehicle-positions-for-agency/1.pbtext?key=TEST&debug
 - http://52.88.82.199:8080/onebusaway-api-webapp/api/gtfs_realtime/trip-updates-for-agency/1.pbtext?key=TEST&debug
