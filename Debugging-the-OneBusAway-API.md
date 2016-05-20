@@ -24,7 +24,7 @@ http://52.88.82.199:6996/json?url=https://data.texas.gov/download/eiei-9rpf/appl
 
 #### Was a new GTFS file released?
 
-- https://data.texas.gov/capital-metro
+- https://data.texas.gov/Capital-Metro/GTFS/r4v4-vz24
 
 #### Are there any errors in the log files?
 
